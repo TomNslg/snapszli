@@ -1,7 +1,7 @@
 {
   "kind": "snapszli-backup",
   "version": 1,
-  "exportedAt": "2026-12-04T21:50:51.880Z",
+  "exportedAt": "2026-12-04T21:51:33.043Z",
   "players": [
     {
       "id": "ms7ypl6k-y0pnd4",
@@ -65,37 +65,6 @@
     }
   ],
   "matches": [
-    {
-      "id": "mx9ikioh-w5noip",
-      "playerA": "ms7ypl6l-u1w89h",
-      "playerB": "ms7ypl6k-y0pnd4",
-      "startedAt": "2026-12-04T21:46:53.201Z",
-      "endedAt": null,
-      "setsA": 0,
-      "setsB": 0,
-      "status": "active",
-      "sets": [
-        {
-          "jeuxA": 1,
-          "jeuxB": 0,
-          "winner": null,
-          "rounds": [
-            {
-              "id": "mx9ipmuc-tpb35k",
-              "trumpSuit": "coeur",
-              "winnerId": "ms7ypl6l-u1w89h",
-              "loserId": "ms7ypl6k-y0pnd4",
-              "marriages": [],
-              "pariPerdu": false,
-              "loserFixed": 48,
-              "leftOut": 0
-            }
-          ]
-        }
-      ],
-      "source": "live",
-      "pointsArtificial": false
-    },
     {
       "id": "msk7na73-nyywj4",
       "playerA": "ms7ypl6l-u1w89h",
@@ -13162,6 +13131,37 @@
       "pointsArtificial": false
     },
     {
+      "id": "mx9ikioh-w5noip",
+      "playerA": "ms7ypl6l-u1w89h",
+      "playerB": "ms7ypl6k-y0pnd4",
+      "startedAt": "2026-12-04T21:46:53.201Z",
+      "endedAt": null,
+      "setsA": 0,
+      "setsB": 0,
+      "status": "active",
+      "sets": [
+        {
+          "jeuxA": 1,
+          "jeuxB": 0,
+          "winner": null,
+          "rounds": [
+            {
+              "id": "mx9ipmuc-tpb35k",
+              "trumpSuit": "coeur",
+              "winnerId": "ms7ypl6l-u1w89h",
+              "loserId": "ms7ypl6k-y0pnd4",
+              "marriages": [],
+              "pariPerdu": false,
+              "loserFixed": 48,
+              "leftOut": 0
+            }
+          ]
+        }
+      ],
+      "source": "live",
+      "pointsArtificial": false
+    },
+    {
       "id": "mwl2nxu5-st3b3z",
       "playerA": "ms7ypl6l-u1w89h",
       "playerB": "ms7yppfl-b9gj94",
@@ -13881,8 +13881,8 @@
   ],
   "settings": {
     "homeIncludeArtificialPoints": false,
-    "contentUpdatedAt": "2026-12-04T21:50:51.880Z",
-    "lastBackupAt": "2026-12-04T21:50:51.880Z"
+    "contentUpdatedAt": "2026-12-04T21:51:33.043Z",
+    "lastBackupAt": "2026-12-04T21:51:33.043Z"
   },
   "skippedSeeds": [],
   "deviceId": "544cc647-d229-4a0f-ab99-ee80dd2bfa88"
