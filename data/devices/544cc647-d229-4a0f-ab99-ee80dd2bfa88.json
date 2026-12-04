@@ -1,7 +1,7 @@
 {
   "kind": "snapszli-backup",
   "version": 1,
-  "exportedAt": "2026-12-04T21:46:27.554Z",
+  "exportedAt": "2026-12-04T21:46:53.205Z",
   "players": [
     {
       "id": "ms7ypl6k-y0pnd4",
@@ -65,6 +65,26 @@
     }
   ],
   "matches": [
+    {
+      "id": "mx9ikioh-w5noip",
+      "playerA": "ms7ypl6l-u1w89h",
+      "playerB": "ms7ypl6k-y0pnd4",
+      "startedAt": "2026-12-04T21:46:53.201Z",
+      "endedAt": null,
+      "setsA": 0,
+      "setsB": 0,
+      "status": "active",
+      "sets": [
+        {
+          "jeuxA": 0,
+          "jeuxB": 0,
+          "winner": null,
+          "rounds": []
+        }
+      ],
+      "source": "live",
+      "pointsArtificial": false
+    },
     {
       "id": "msk7na73-nyywj4",
       "playerA": "ms7ypl6l-u1w89h",
@@ -13138,7 +13158,7 @@
       "endedAt": null,
       "setsA": 2,
       "setsB": 0,
-      "status": "active",
+      "status": "abandoned",
       "sets": [
         {
           "jeuxA": 7,
@@ -13850,8 +13870,8 @@
   ],
   "settings": {
     "homeIncludeArtificialPoints": false,
-    "contentUpdatedAt": "2026-12-04T21:46:27.554Z",
-    "lastBackupAt": "2026-12-04T21:46:27.554Z"
+    "contentUpdatedAt": "2026-12-04T21:46:53.205Z",
+    "lastBackupAt": "2026-12-04T21:46:53.205Z"
   },
   "skippedSeeds": [],
   "deviceId": "544cc647-d229-4a0f-ab99-ee80dd2bfa88"
