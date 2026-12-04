@@ -1,7 +1,7 @@
 {
   "kind": "snapszli-backup",
   "version": 1,
-  "exportedAt": "2026-12-04T22:07:44.413Z",
+  "exportedAt": "2026-12-04T22:08:50.249Z",
   "players": [
     {
       "id": "ms7ypl6k-y0pnd4",
@@ -13142,7 +13142,7 @@
       "sets": [
         {
           "jeuxA": 4,
-          "jeuxB": 0,
+          "jeuxB": 1,
           "winner": null,
           "rounds": [
             {
@@ -13188,6 +13188,25 @@
               "pariPerdu": false,
               "loserFixed": 14,
               "leftOut": 59
+            },
+            {
+              "id": "mx9jcqx3-f3e27v",
+              "trumpSuit": "grelot",
+              "winnerId": "ms7ypl6k-y0pnd4",
+              "loserId": "ms7ypl6l-u1w89h",
+              "marriages": [
+                {
+                  "suit": "feuille",
+                  "playerId": "ms7ypl6k-y0pnd4"
+                },
+                {
+                  "suit": "coeur",
+                  "playerId": "ms7ypl6l-u1w89h"
+                }
+              ],
+              "pariPerdu": false,
+              "loserFixed": 14,
+              "leftOut": 51
             }
           ]
         }
@@ -13915,8 +13934,8 @@
   ],
   "settings": {
     "homeIncludeArtificialPoints": false,
-    "contentUpdatedAt": "2026-12-04T22:07:44.413Z",
-    "lastBackupAt": "2026-12-04T22:07:44.413Z"
+    "contentUpdatedAt": "2026-12-04T22:08:50.249Z",
+    "lastBackupAt": "2026-12-04T22:08:50.249Z"
   },
   "skippedSeeds": [],
   "deviceId": "544cc647-d229-4a0f-ab99-ee80dd2bfa88"
