@@ -1,7 +1,7 @@
 {
   "kind": "snapszli-backup",
   "version": 1,
-  "exportedAt": "2026-12-04T22:00:41.052Z",
+  "exportedAt": "2026-12-04T22:03:18.840Z",
   "players": [
     {
       "id": "ms7ypl6k-y0pnd4",
@@ -13900,8 +13900,8 @@
   ],
   "settings": {
     "homeIncludeArtificialPoints": false,
-    "contentUpdatedAt": "2026-12-04T22:00:41.052Z",
-    "lastBackupAt": "2026-12-04T22:00:41.052Z"
+    "contentUpdatedAt": "2026-12-04T22:03:18.840Z",
+    "lastBackupAt": "2026-12-04T22:03:18.840Z"
   },
   "skippedSeeds": [],
   "deviceId": "544cc647-d229-4a0f-ab99-ee80dd2bfa88"
